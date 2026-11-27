@@ -26,18 +26,6 @@
 
     <div class="character-grid">
       <article class="character-card card-papi">
-        <div class="character-image-frame">
-          <img
-            src="/images/papi-character.png"
-            alt="Papi character portrait wearing his signature blue polo"
-            width="480"
-            height="640"
-            loading="lazy"
-            class="character-image character-image--contain"
-            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-          />
-          <div class="character-fallback" aria-hidden="true">Papi</div>
-        </div>
         <h3>Papi</h3>
         <p>
           The proud, encouraging dad who loves cheering his girls on as they
@@ -46,18 +34,6 @@
       </article>
 
       <article class="character-card card-sophia">
-        <div class="character-image-frame">
-          <img
-            src="/images/sophia-character.png"
-            alt="Sophia character portrait in her coral Big Sis shirt"
-            width="480"
-            height="640"
-            loading="lazy"
-            class="character-image character-image--cover"
-            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-          />
-          <div class="character-fallback" aria-hidden="true">Sophia</div>
-        </div>
         <h3>Sophia</h3>
         <p>
           The curious, confident 3-year-old big sister ready to lead the way and
@@ -66,18 +42,6 @@
       </article>
 
       <article class="character-card card-gabi">
-        <div class="character-image-frame">
-          <img
-            src="/images/gabi-character.png"
-            alt="Gabi character portrait smiling in her sunny yellow romper"
-            width="480"
-            height="640"
-            loading="lazy"
-            class="character-image character-image--cover"
-            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-          />
-          <div class="character-fallback" aria-hidden="true">Gabi</div>
-        </div>
         <h3>Gabi</h3>
         <p>
           The joyful, energetic toddler little sister clapping along, learning
@@ -114,6 +78,7 @@
     height: auto;
     object-fit: contain;
     margin: 0 auto;
+    background-color: var(--color-cream);
   }
 
   .lineup-fallback {
@@ -131,7 +96,7 @@
   .character-card {
     background: #FFFDF8;
     border-radius: 16px;
-    padding: 1rem;
+    padding: 1.5rem;
     box-shadow: var(--shadow);
   }
 
@@ -145,41 +110,6 @@
 
   .card-gabi {
     border: 2px solid #F4C430;
-  }
-
-  .character-image-frame {
-    aspect-ratio: 3 / 4;
-    background: var(--color-cream);
-    border-radius: 12px;
-    margin-bottom: 0.85rem;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    overflow: hidden;
-  }
-
-  .character-image {
-    width: 100%;
-    height: 100%;
-  }
-
-  .character-image--contain {
-    object-fit: contain;
-  }
-
-  .character-image--cover {
-    object-fit: cover;
-    border-radius: 12px;
-  }
-
-  .character-fallback {
-    display: none;
-    width: 100%;
-    height: 100%;
-    align-items: center;
-    justify-content: center;
-    color: var(--color-muted);
-    font-weight: 700;
   }
 
   .character-card h3 {

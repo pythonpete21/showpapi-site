@@ -75,17 +75,18 @@
   border-radius: 1.25rem;
   box-shadow: var(--shadow), 0 0 0 6px var(--color-sky);
   overflow: hidden;
-  background: #e8e0d4;
-  padding: 0px;                    /* Adds breathing room around the image */
+  background: var(--color-cream);
+  padding: 0;
   box-sizing: border-box;
 }
 
 .cover-frame img {
   width: 100%;
-  height: auto;                     /* Let the image keep its natural height */
+  height: auto;
   display: block;
   border-radius: 1rem;
-  object-fit: contain;              /* Prevents cropping */
+  object-fit: contain;
+  background-color: var(--color-cream);
 }
 
   .cover-placeholder {
