@@ -13,30 +13,19 @@
         from learning something new.
       </p>
       <p class="section-body">
-        In each book, a young child earns the chance to say <em>"I'll Show Papi!"</em>
-        — sharing a new skill with the most important person in their world. From
-        ABCs to 123s and beyond, every title builds early literacy and numeracy
-        while wrapping kids in warmth, encouragement, and family love.
+        Each story celebrates children sharing a new skill with the people who
+        cheer them on.
       </p>
     </div>
 
-    <div class="si-cards">
-      <div class="si-card">
-        <span class="card-icon">🎓</span>
-        <h3>Early Learning</h3>
-        <p>Each book targets a core developmental milestone — letters, numbers, shapes, and more.</p>
-      </div>
-      <div class="si-card">
-        <span class="card-icon">❤️</span>
-        <h3>Family First</h3>
-        <p>Stories rooted in the father-child relationship, celebrating everyday pride and connection.</p>
-      </div>
-      <div class="si-card">
-        <span class="card-icon">📖</span>
-        <h3>Growing Series</h3>
-        <p>New titles are always on the way — each one a new milestone, a new adventure.</p>
-      </div>
-    </div>
+    <img
+      src="/images/show-papi-logo.png"
+      alt="Show Papi Children's Book Series Logo"
+      class="series-logo"
+      width="420"
+      height="240"
+      loading="lazy"
+    />
   </div>
 </section>
 
@@ -56,39 +45,12 @@
     margin-bottom: 1.25rem;
   }
 
-  .si-cards {
-    display: flex;
-    flex-direction: column;
-    gap: 1.25rem;
-  }
-
-  .si-card {
-    background: var(--color-cream);
-    border-radius: var(--radius);
-    padding: 1.5rem;
-    display: flex;
-    gap: 1rem;
-    align-items: flex-start;
-    box-shadow: var(--shadow);
-  }
-
-  .card-icon {
-    font-size: 2rem;
-    line-height: 1;
-    flex-shrink: 0;
-    margin-top: 0.1rem;
-  }
-
-  .si-card h3 {
-    font-size: 1.05rem;
-    font-weight: 800;
-    color: var(--color-navy);
-    margin-bottom: 0.35rem;
-  }
-
-  .si-card p {
-    font-size: 0.95rem;
-    color: var(--color-muted);
+  .series-logo {
+    width: min(100%, 420px);
+    height: auto;
+    object-fit: contain;
+    align-self: center;
+    justify-self: center;
   }
 
   @media (max-width: 768px) {
