@@ -3,20 +3,20 @@
 ---
 
 <section id="about" class="about">
-  <div class="container about-inner">
-    <div class="author-avatar" aria-hidden="true">
-      <img
-        src="/images/author-photo.jpg"
-        alt="Author photo"
-        width="200"
-        height="200"
-        loading="lazy"
-        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-      />
-      <div class="avatar-placeholder">✍️</div>
-    </div>
+  <div class="container">
+    <article class="about-card">
+      <div class="about-logo-wrap">
+        <img
+          src="/images/show-papi-logo.png"
+          alt="Show Papi Children's Book Series Logo"
+          width="180"
+          height="80"
+          loading="lazy"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-flex';"
+        />
+        <span class="about-logo-fallback" aria-hidden="true">Show Papi</span>
+      </div>
 
-    <div class="about-text">
       <p class="section-label">Meet the Author</p>
       <h2 class="section-title">A Story Born From Love</h2>
       <p class="section-body">
@@ -48,7 +48,7 @@
           ✉️ Contact
         </a>
       </div>
-    </div>
+    </article>
   </div>
 </section>
 
@@ -57,46 +57,51 @@
     background: var(--color-cream);
   }
 
-  .about-inner {
-    display: grid;
-    grid-template-columns: auto 1fr;
-    gap: 4rem;
-    align-items: center;
+  .about-card {
+    max-width: 760px;
+    margin: 0 auto;
+    text-align: center;
+    background: #fffdf8;
+    border: 2px solid var(--color-primary-blue);
+    border-radius: 1rem;
+    padding: clamp(1.75rem, 4vw, 2.6rem);
+    box-shadow: var(--shadow);
   }
 
-  .author-avatar {
-    flex-shrink: 0;
+  .about-logo-wrap {
+    margin-bottom: 1rem;
+    min-height: 64px;
   }
 
-  .author-avatar img {
+  .about-logo-wrap img {
+    margin: 0 auto;
     width: 180px;
-    height: 180px;
-    border-radius: 50%;
-    object-fit: cover;
-    box-shadow: 0 0 0 6px var(--color-sunshine), var(--shadow);
+    height: 80px;
+    object-fit: contain;
   }
 
-  .avatar-placeholder {
+  .about-logo-fallback {
     display: none;
-    width: 180px;
-    height: 180px;
-    border-radius: 50%;
-    background: linear-gradient(135deg, var(--color-sunshine), var(--color-coral));
-    font-size: 4rem;
     align-items: center;
     justify-content: center;
-    box-shadow: 0 0 0 6px var(--color-sunshine), var(--shadow);
+    font-family: var(--font-display);
+    font-weight: 800;
+    color: var(--color-primary-blue);
   }
 
-  .about-text .section-body {
-    margin-bottom: 1.25rem;
+  .about-card .section-body {
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 1rem;
+    max-width: 58ch;
   }
 
   .author-social {
     display: flex;
+    justify-content: center;
     gap: 1rem;
     flex-wrap: wrap;
-    margin-top: 0.5rem;
+    margin-top: 0.75rem;
   }
 
   .social-link {
@@ -118,20 +123,5 @@
   .social-link:hover {
     border-color: var(--color-coral);
     transform: translateY(-2px);
-  }
-
-  @media (max-width: 768px) {
-    .about-inner {
-      grid-template-columns: 1fr;
-      text-align: center;
-    }
-
-    .author-avatar {
-      margin: 0 auto;
-    }
-
-    .author-social {
-      justify-content: center;
-    }
   }
 </style>

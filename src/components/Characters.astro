@@ -1,0 +1,201 @@
+---
+// Meet the Characters section
+---
+
+<section id="characters" class="characters">
+  <div class="container">
+    <div class="characters-header">
+      <p class="section-label">Meet the Characters</p>
+      <h2 class="section-title">The Show Papi Family</h2>
+      <p class="section-body">
+        Our stories are powered by one loving family learning and growing together.
+      </p>
+    </div>
+
+    <div class="characters-lineup">
+      <img
+        src="/images/Show_Papi_Master_Standing_Lineup_Transparent.png"
+        alt="True-scale standing lineup of Papi, Sophia, and Gabi"
+        width="540"
+        height="540"
+        loading="lazy"
+        onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+      />
+      <p class="lineup-fallback" aria-hidden="true">Family lineup image unavailable.</p>
+    </div>
+
+    <div class="character-grid">
+      <article class="character-card card-papi">
+        <div class="character-image-frame">
+          <img
+            src="/images/papi-character.png"
+            alt="Papi character portrait wearing his signature blue polo"
+            width="480"
+            height="640"
+            loading="lazy"
+            class="character-image character-image--contain"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <div class="character-fallback" aria-hidden="true">Papi</div>
+        </div>
+        <h3>Papi</h3>
+        <p>
+          The proud, encouraging dad who loves cheering his girls on as they
+          master every new milestone.
+        </p>
+      </article>
+
+      <article class="character-card card-sophia">
+        <div class="character-image-frame">
+          <img
+            src="/images/sophia-character.png"
+            alt="Sophia character portrait in her coral Big Sis shirt"
+            width="480"
+            height="640"
+            loading="lazy"
+            class="character-image character-image--cover"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <div class="character-fallback" aria-hidden="true">Sophia</div>
+        </div>
+        <h3>Sophia</h3>
+        <p>
+          The curious, confident 3-year-old big sister ready to lead the way and
+          say <em>"I'll Show Papi!"</em>
+        </p>
+      </article>
+
+      <article class="character-card card-gabi">
+        <div class="character-image-frame">
+          <img
+            src="/images/gabi-character.png"
+            alt="Gabi character portrait smiling in her sunny yellow romper"
+            width="480"
+            height="640"
+            loading="lazy"
+            class="character-image character-image--cover"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <div class="character-fallback" aria-hidden="true">Gabi</div>
+        </div>
+        <h3>Gabi</h3>
+        <p>
+          The joyful, energetic toddler little sister clapping along, learning
+          every step, and sharing big smiles.
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+  .characters {
+    background: var(--color-cream);
+  }
+
+  .characters-header {
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+
+  .characters-header .section-body {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .characters-lineup {
+    margin: 0 auto 2rem;
+    max-width: 540px;
+  }
+
+  .characters-lineup img {
+    width: 100%;
+    max-width: 540px;
+    height: auto;
+    object-fit: contain;
+    margin: 0 auto;
+  }
+
+  .lineup-fallback {
+    display: none;
+    text-align: center;
+    color: var(--color-muted);
+  }
+
+  .character-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+  }
+
+  .character-card {
+    background: #FFFDF8;
+    border-radius: 16px;
+    padding: 1rem;
+    box-shadow: var(--shadow);
+  }
+
+  .card-papi {
+    border: 2px solid #3A7CA5;
+  }
+
+  .card-sophia {
+    border: 2px solid #E07A5F;
+  }
+
+  .card-gabi {
+    border: 2px solid #F4C430;
+  }
+
+  .character-image-frame {
+    aspect-ratio: 3 / 4;
+    background: var(--color-cream);
+    border-radius: 12px;
+    margin-bottom: 0.85rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+
+  .character-image {
+    width: 100%;
+    height: 100%;
+  }
+
+  .character-image--contain {
+    object-fit: contain;
+  }
+
+  .character-image--cover {
+    object-fit: cover;
+    border-radius: 12px;
+  }
+
+  .character-fallback {
+    display: none;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-muted);
+    font-weight: 700;
+  }
+
+  .character-card h3 {
+    font-size: 1.4rem;
+    color: var(--color-navy);
+    margin-bottom: 0.35rem;
+  }
+
+  .character-card p {
+    color: var(--color-muted);
+    line-height: 1.55;
+  }
+
+  @media (max-width: 900px) {
+    .character-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

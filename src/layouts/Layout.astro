@@ -44,7 +44,7 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Sniglet:wght@400;800&display=swap"
       rel="stylesheet"
     />
   </head>
@@ -61,14 +61,22 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
   }
 
   :root {
-    --color-sunshine:  #FFCD3C;
-    --color-coral:     #FF6B6B;
-    --color-sky:       #4ECDC4;
-    --color-navy:      #1A2238;
-    --color-cream:     #FFF9F0;
-    --color-text:      #2D2D2D;
-    --color-muted:     #6B7280;
+    --color-background: #F7EFDD;
+    --color-primary-blue: #3A7CA5;
+    --color-sunny-yellow: #F4C430;
+    --color-soft-coral: #E07A5F;
+    --color-fresh-green: #81B29A;
+    --color-shadow-neutral: #A89F91;
+    --color-text-dark: #2C3E50;
+    --color-cream: var(--color-background);
+    --color-sunshine: var(--color-sunny-yellow);
+    --color-coral: var(--color-soft-coral);
+    --color-sky: var(--color-primary-blue);
+    --color-navy: var(--color-text-dark);
+    --color-text: var(--color-text-dark);
+    --color-muted: var(--color-shadow-neutral);
     --font-main: 'Nunito', system-ui, sans-serif;
+    --font-display: 'Sniglet', 'Nunito', system-ui, sans-serif;
     --max-width: 1100px;
     --radius: 1rem;
     --shadow: 0 4px 24px rgba(0,0,0,0.10);
@@ -115,10 +123,18 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 
   .section-title {
     font-size: clamp(1.75rem, 4vw, 2.75rem);
-    font-weight: 900;
+    font-family: var(--font-display);
+    font-weight: 800;
     line-height: 1.15;
     color: var(--color-navy);
     margin-bottom: 1rem;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
   }
 
   .section-body {

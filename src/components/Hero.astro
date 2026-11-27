@@ -5,7 +5,15 @@
 <section id="hero" class="hero">
   <div class="container hero-inner">
     <div class="hero-text">
-      <p class="series-badge">📚 A Children's Book Series</p>
+      <p class="series-badge">
+        <img
+          src="/images/show-papi-logo.png"
+          alt="Show Papi Children's Book Series Logo"
+          width="110"
+          height="48"
+        />
+        <span>A Children's Book Series</span>
+      </p>
       <h1 class="hero-title">
         Learning is an <em>adventure</em> — and Papi can't wait to see!
       </h1>
@@ -42,7 +50,7 @@
 
 <style>
   .hero {
-    background: linear-gradient(135deg, #fff9f0 0%, #fff3d6 100%);
+    background: linear-gradient(135deg, var(--color-cream) 0%, #fffdf6 100%);
     padding: 5rem 1.5rem 4rem;
     overflow: hidden;
     position: relative;
@@ -52,8 +60,8 @@
     content: '';
     position: absolute;
     inset: 0;
-    background-image: radial-gradient(circle at 80% 20%, rgba(255, 205, 60, 0.25) 0%, transparent 60%),
-                      radial-gradient(circle at 10% 80%, rgba(78, 205, 196, 0.18) 0%, transparent 50%);
+    background-image: radial-gradient(circle at 80% 20%, rgba(244, 196, 48, 0.22) 0%, transparent 60%),
+                      radial-gradient(circle at 10% 80%, rgba(58, 124, 165, 0.14) 0%, transparent 50%);
     pointer-events: none;
   }
 
@@ -67,20 +75,29 @@
   }
 
   .series-badge {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
     background: var(--color-sunshine);
     color: var(--color-navy);
     font-weight: 800;
     font-size: 0.875rem;
-    padding: 0.35rem 1rem;
+    padding: 0.35rem 0.85rem;
     border-radius: 3rem;
     margin-bottom: 1.25rem;
     letter-spacing: 0.03em;
   }
 
+  .series-badge img {
+    width: 88px;
+    height: 36px;
+    object-fit: contain;
+    flex-shrink: 0;
+  }
+
   .hero-title {
     font-size: clamp(2rem, 4.5vw, 3.25rem);
-    font-weight: 900;
+    font-weight: 800;
     line-height: 1.15;
     color: var(--color-navy);
     margin-bottom: 1.25rem;

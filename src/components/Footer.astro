@@ -1,14 +1,21 @@
 ---
 // Footer
-const year = new Date().getFullYear();
 ---
 
 <footer class="site-footer">
   <div class="container footer-inner">
     <div class="footer-brand">
       <a href="/" class="brand" aria-label="Show Papi — Home">
-        <span>📚</span>
-        <span>Show Papi</span>
+        <img
+          src="/images/show-papi-logo.png"
+          alt="Show Papi Children's Book Series Logo"
+          class="brand-logo"
+          width="180"
+          height="72"
+          loading="lazy"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-flex';"
+        />
+        <span class="brand-fallback">Show Papi</span>
       </a>
       <p>A children's book series celebrating learning, love, and family.</p>
     </div>
@@ -17,6 +24,7 @@ const year = new Date().getFullYear();
       <h4>Explore</h4>
       <ul>
         <li><a href="#series">About the Series</a></li>
+        <li><a href="#characters">Meet the Characters</a></li>
         <li><a href="#featured">Book 1: ABCs</a></li>
         <li><a href="#coming-soon">Coming Soon</a></li>
         <li><a href="#about">About the Author</a></li>
@@ -35,7 +43,7 @@ const year = new Date().getFullYear();
 
   <div class="footer-bottom">
     <div class="container">
-      <p>&copy; {year} Show Papi. All rights reserved.</p>
+      <p>&copy; 2008, 2026 Show Papi by Peter Joseph Batista. All rights reserved.</p>
       <p class="footer-tagline">Made with ❤️ for curious kids everywhere.</p>
     </div>
   </div>
@@ -58,16 +66,24 @@ const year = new Date().getFullYear();
   .footer-brand .brand {
     display: flex;
     align-items: center;
-    gap: 0.5rem;
-    font-weight: 900;
-    font-size: 1.2rem;
+    gap: 0.25rem;
     color: #fff;
     text-decoration: none;
     margin-bottom: 0.75rem;
   }
 
-  .footer-brand .brand span:first-child {
-    font-size: 1.4rem;
+  .brand-logo {
+    width: 180px;
+    height: 72px;
+    object-fit: contain;
+  }
+
+  .brand-fallback {
+    display: none;
+    font-family: var(--font-display);
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: #fff;
   }
 
   .footer-brand p {
