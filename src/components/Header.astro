@@ -12,7 +12,7 @@
         width="132"
         height="56"
       />
-      <span class="brand-name">Show Papi</span>
+      <span class="brand-name">Show Papi <span class="brand-descriptor">- A Children's Book Series</span></span>
     </a>
 
     <nav aria-label="Main navigation">
@@ -98,6 +98,11 @@
     font-family: var(--font-display);
   }
 
+  .brand-descriptor {
+    font-size: 0.8em;
+    font-weight: 600;
+  }
+
   .nav-links {
     display: flex;
     align-items: center;
@@ -176,6 +181,10 @@
   }
 
   @media (max-width: 768px) {
+    .brand-descriptor {
+      display: none;
+    }
+
     .nav-links {
       display: none;
     }
