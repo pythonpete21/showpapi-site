@@ -31,7 +31,15 @@
           <p>I'll Show Papi...<br />I Know My ABCs</p>
         </div>
       </div>
-      <div class="cover-badge">Book 1 — Available Now!</div>
+      <a
+        href="https://books.apple.com/us/book/ill-show-papi-i-know-my-abcs/id1466316316"
+        class="cover-badge"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Purchase I'll Show Papi... I Know My ABCs on Apple Books"
+      >
+        Book 1 — Available Now!
+      </a>
     </div>
   </div>
 </section>
@@ -141,6 +149,13 @@
     padding: 0.4rem 1.2rem;
     border-radius: 3rem;
     letter-spacing: 0.03em;
+    text-decoration: none;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+
+  .cover-badge:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
   }
 
   @media (max-width: 768px) {
