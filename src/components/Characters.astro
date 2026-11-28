@@ -14,14 +14,16 @@
 
     <div class="character-grid">
       <article class="character-card card-papi">
-        <img
-          src="/images/papi-character.png"
-          alt="Papi standing with his hands in his pockets"
-          class="character-image"
-          width="320"
-          height="320"
-          loading="lazy"
-        />
+        <div class="character-portrait">
+          <img
+            src="/images/papi-character.png"
+            alt="Papi standing with his hands in his pockets"
+            class="character-image image-papi"
+            width="320"
+            height="320"
+            loading="lazy"
+          />
+        </div>
         <h3>Papi</h3>
         <p>
           Papi is the proud, encouraging dad who loves cheering his girls on as they
@@ -30,14 +32,16 @@
       </article>
 
       <article class="character-card card-sophia">
-        <img
-          src="/images/sophia-character.png"
-          alt="Sophia standing with her hands behind her back"
-          class="character-image"
-          width="320"
-          height="320"
-          loading="lazy"
-        />
+        <div class="character-portrait">
+          <img
+            src="/images/sophia-character.png"
+            alt="Sophia standing with her hands behind her back"
+            class="character-image image-sophia"
+            width="320"
+            height="320"
+            loading="lazy"
+          />
+        </div>
         <h3>Sophia</h3>
         <p>
           Sophia is the curious, confident big sister ready to lead the way and
@@ -46,14 +50,16 @@
       </article>
 
       <article class="character-card card-gabi">
-        <img
-          src="/images/gabi-character.png"
-          alt="Gabi smiling in her yellow sun outfit"
-          class="character-image"
-          width="320"
-          height="320"
-          loading="lazy"
-        />
+        <div class="character-portrait">
+          <img
+            src="/images/gabi-character.png"
+            alt="Gabi smiling in her yellow sun outfit"
+            class="character-image image-gabi"
+            width="320"
+            height="320"
+            loading="lazy"
+          />
+        </div>
         <h3>Gabi</h3>
         <p>
           Gabi is the joyful, energetic toddler little sister clapping along, learning
@@ -93,13 +99,31 @@
     text-align: center;
   }
 
-  .character-image {
-    width: 100%;
+  .character-portrait {
     height: 260px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    margin-bottom: 1rem;
+  }
+
+  .character-image {
+    width: auto;
+    max-width: 100%;
     object-fit: contain;
-    object-position: center bottom;
-    margin: 0 auto 1rem;
     background-color: var(--color-cream);
+  }
+
+  .image-papi {
+    height: 260px;
+  }
+
+  .image-sophia {
+    height: 145px;
+  }
+
+  .image-gabi {
+    height: 100px;
   }
 
   .card-papi {
