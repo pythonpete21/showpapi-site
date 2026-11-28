@@ -19,7 +19,8 @@
       </h1>
       <p class="hero-sub">
         A warm, playful children's book series about learning, confidence, and
-        the joy of saying, <strong>"I'll Show Papi!"</strong>
+        the joy of saying, <strong>"I'll Show Papi!"</strong> Follow @Papi,
+        @Sophia, and @Gabi as they learn and grow together.
       </p>
       <div class="hero-cta">
         <a href="#featured" class="btn btn-primary">Meet the First Book</a>
@@ -29,7 +30,7 @@
     <div class="hero-cover">
       <div class="cover-wrapper">
         <img
-          src="/images/abcs-cover.png?v=20261127"
+          src="/images/abcs-cover.png"
           alt="Book cover: I'll Show Papi… I Know My ABCs"
           width="340"
           height="420"
@@ -48,7 +49,7 @@
 
 <style>
   .hero {
-    background: linear-gradient(135deg, var(--color-cream) 0%, #fffdf6 100%);
+    background: var(--color-cream);
     padding: 5rem 1.5rem 4rem;
     overflow: hidden;
     position: relative;
@@ -57,9 +58,13 @@
   .hero::before {
     content: '';
     position: absolute;
-    inset: 0;
-    background-image: radial-gradient(circle at 80% 20%, rgba(244, 196, 48, 0.22) 0%, transparent 60%),
-                      radial-gradient(circle at 10% 80%, rgba(58, 124, 165, 0.14) 0%, transparent 50%);
+    width: 8px;
+    height: 180px;
+    right: 7%;
+    top: 50%;
+    transform: translateY(-50%);
+    background: var(--color-sunshine);
+    border-radius: 999px;
     pointer-events: none;
   }
 
@@ -157,7 +162,7 @@
     gap: 0.75rem;
     width: 100%;
     min-height: 340px;
-    background: linear-gradient(135deg, #ffe082, #ffb300);
+    background: var(--color-sunshine);
     border-radius: 1.25rem;
     padding: 2rem;
     text-align: center;
