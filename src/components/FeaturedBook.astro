@@ -19,7 +19,15 @@
           <p>I'll Show Papi...<br />I Know My ABCs</p>
         </div>
       </div>
-      <div class="book-tag">Book 1 of the Series</div>
+      <a
+        href="https://books.apple.com/us/book/ill-show-papi-i-know-my-abcs/id1466316316"
+        class="book-tag"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Purchase I'll Show Papi... I Know My ABCs on Apple Books"
+      >
+        Book 1 of the Series
+      </a>
     </div>
 
     <div class="feat-text">
@@ -124,6 +132,13 @@
     padding: 0.35rem 1rem;
     border-radius: 3rem;
     letter-spacing: 0.04em;
+    text-decoration: none;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+
+  .book-tag:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
   }
 
   /* Text */
