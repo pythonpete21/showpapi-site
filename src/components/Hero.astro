@@ -11,9 +11,6 @@
       <p class="hero-sub">
         Long before children learn to navigate the big world outside, they are naturally wired to connect with the voices they love most at home. A child's instinct to share their discoveries with their parents is a beautiful, built-in bond—but as they grow, the noise of the world can begin to drown out that connection.
       </p>
-      <div class="hero-cta">
-        <a href="#featured" class="btn btn-primary">Meet the First Book</a>
-      </div>
     </div>
 
     <div class="hero-cover">
@@ -47,7 +44,7 @@
 <style>
   .hero {
     background: var(--color-cream);
-    padding: 5rem 1.5rem 4rem;
+    padding: 3rem 1.5rem 4rem;
     overflow: hidden;
     position: relative;
   }
@@ -81,13 +78,6 @@
     color: var(--color-muted);
     max-width: 48ch;
     margin-bottom: 2rem;
-  }
-
-  .hero-cta {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 1rem;
-    align-items: center;
   }
 
   /* Cover */
@@ -159,6 +149,10 @@
   }
 
   @media (max-width: 768px) {
+    .hero {
+      padding: 2.5rem 1.5rem 3rem;
+    }
+
     .hero-inner {
       grid-template-columns: 1fr;
       text-align: center;
@@ -172,8 +166,5 @@
       margin-inline: auto;
     }
 
-    .hero-cta {
-      justify-content: center;
-    }
   }
 </style>
